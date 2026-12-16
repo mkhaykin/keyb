@@ -1,2 +1,4 @@
+nuitka
 pre-commit
 pytest
+stickytape
